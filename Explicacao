@@ -1,0 +1,6 @@
+# Comunicação Python para C
+
+Esse projeto mostra uma comunicação simples entre Python e C usando arquivo texto.
+
+O Python escreve uma mensagem em um arquivo.
+O C lê o arquivo e mostra a mensagem na tela.
